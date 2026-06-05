@@ -1,0 +1,55 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment and local config
+.env
+.env.*
+*.local
+
+# Large datasets and captures
+data/cicids2017/
+data/pcap_dataset/
+data/*.pcap
+data/*.pcapng
+data/*.csv
+data/*.parquet
+
+# Trained models
+models/*.joblib
+models/*.pkl
+models/*.pickle
+
+# Generated reports and exports
+results/*.csv
+results/*.txt
+results/*.png
+results/*.jpg
+results/*.jpeg
+results/*.pdf
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+~$*
+
+scripts/
+
